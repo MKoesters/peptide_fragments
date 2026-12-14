@@ -1,4 +1,4 @@
-pandas
+pandas<3  # unimod_mapper 0.6.8 breaks on pandas 3
 numpy
 pyqms
 chemical_composition

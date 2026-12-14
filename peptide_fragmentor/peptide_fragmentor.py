@@ -190,7 +190,7 @@ class PeptideFragment0r:
         return pd.DataFrame(all_rows)
 
     def fragment_peptide(self, upep, charges=None, neutral_losses=None, ion_series=None):
-        self.fragment(upep, charges=charges, neutral_losses=neutral_losses, ions=ion_series)
+        return self.fragment(upep, charges=charges, neutral_losses=neutral_losses, ions=ion_series)
 
 
 if __name__ == '__main__':
